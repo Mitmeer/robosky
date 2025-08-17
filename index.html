@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoboSky - Родительский контроль</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <img src="images/logo.svg" alt="RoboSky" class="header__logo-img">
+            </div>
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="#features" class="header__nav-link">Возможности</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#filtering" class="header__nav-link">Фильтрация</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#cta" class="header__nav-link">Попробовать</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="header__cta-button" data-modal="phone">Попробовать бесплатно*</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">
+                        <span class="hero__title-part">Рады представить наш новый продукт —</span>
+                        <span class="hero__title-highlight">«Родительский контроль» от компании RoboSky.</span>
+                    </h1>
+                    <p class="hero__description">
+                        Это инновационное решение, которое поможет вам обеспечить безопасность и благополучие ваших детей в Интернете
+                    </p>
+                </div>
+                <div class="hero__cta">
+                    <button class="hero__cta-button" data-modal="phone">Попробовать бесплатно*</button>
+                    <p class="hero__cta-note">1 мес бесплатно, далее 150 руб/мес*</p>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="images/hero-image.png" alt="Родительский контроль" class="hero__image-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="features__container">
+            <h2 class="features__title">Что мы фильтруем и блокируем</h2>
+            <div class="features__grid">
+                <!-- Feature Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <span class="feature-card__icon-text">18+</span>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="adult">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Материалы для взрослых</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты, содержащие порнографический, вредоносный или запрещённый контент, в том числе, порнографию, материалы с содержанием рекламы потребления наркотиков, насилия и дискриминации
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M6.67 3.33L33.33 3.33L33.33 36.67L6.67 36.67L6.67 3.33Z" stroke="white" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="gambling">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Азартные игры</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты, пропагандирующие или представляющие информацию по азартным играм, включая сайты по азартным онлайн-играм
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M2.5 7.5L37.5 7.5L37.5 32.5L2.5 32.5L2.5 7.5Z" stroke="white" stroke-width="2.5"/>
+                                <path d="M2.5 17.5L37.5 17.5" stroke="white" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="paid">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Платный контент</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты, которые позволяют пользователям просматривать определенные веб-страницы, почтовые сообщения или рекламу, проходить по ссылкам или отвечать на запросы
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M10.39 5.42L20.61 5.42L20.61 27.67L10.39 27.67L10.39 5.42Z" stroke="white" stroke-width="2.5"/>
+                                <path d="M7.08 27.08L32.91 27.08" stroke="white" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="downloads">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Загрузки</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты, предоставляющие совместный доступ к файлам для для их распространения, включая P2P, онлайн хранилище данных и контент мобильных устройств (например, музыка и приложения)
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 5 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M5 5L29.55 5L29.55 29.55L5 29.55L5 5Z" stroke="white" stroke-width="2.5"/>
+                                <path d="M26.43 26.43L35 26.43L35 35L26.43 35L26.43 26.43Z" stroke="white" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="search">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Поисковая система</h3>
+                        <p class="feature-card__description">
+                            Сайты, выполняющие поиск информации в интернете
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 6 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M5.83 20L27.5 20L27.5 23.13L5.83 23.13L5.83 20Z" stroke="white" stroke-width="2"/>
+                                <path d="M16.67 0L33.38 0L33.38 25.83L16.67 25.83L16.67 0Z" stroke="white" stroke-width="2"/>
+                                <path d="M0 0L16.71 0L16.71 25.83L0 25.83L0 0Z" stroke="white" stroke-width="2"/>
+                                <path d="M8.33 10L25 10L25 16.67L8.33 16.67L8.33 10Z" stroke="white" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="communication">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Сетевое общение</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты, на которых поддерживается общение между пользователями через текстовый, голосовой или видео-формат, включая электронную почту, блоги, онлайн-форумы, IP-телефонию и видео-чат
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 7 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M3.33 8.33L34.67 8.33L34.67 33.33L3.33 33.33L3.33 8.33Z" stroke="white" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="social">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Социальные сети</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты для самовыражения или общения, связывающие людей и их активность по схожим интересам, работе и знакомствам
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 8 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M8.33 8L33.33 8L33.33 32L8.33 32L8.33 8Z" stroke="white" stroke-width="2.5"/>
+                                <path d="M25 0.33L25 23.33" stroke="white" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="media">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Медиа</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты, на которых предлагается бесплатный, платный, аудио и/или видео контент с подпиской, в том числе, потоковое видео, телепрограммы, музыкальные файлы для скачивания
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Feature Card 9 -->
+                <div class="feature-card">
+                    <div class="feature-card__header">
+                        <div class="feature-card__icon">
+                            <div class="feature-card__icon-bg"></div>
+                            <svg class="feature-card__icon-svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <path d="M8.74 3.75L33.75 3.75L33.75 37.5L8.74 37.5L8.74 3.75Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <button class="feature-card__toggle" data-feature="education">
+                            <svg class="feature-card__toggle-icon" width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                <path d="M1.5 5.62L9 13.12L16.5 5.62" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="feature-card__content">
+                        <h3 class="feature-card__title">Половое образование</h3>
+                        <p class="feature-card__description">
+                            Веб-сайты, на которых подробно обсуждаются вопросы половой жизни, рождаемости, безопасного секса и контроля рождаемости, заболеваний, передающихся половым путём
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="cta__container">
+            <div class="cta__image">
+                <img src="images/cta-image.png" alt="Защита детей" class="cta__image-img">
+            </div>
+            <div class="cta__content">
+                <div class="cta__text">
+                    <h2 class="cta__title">
+                        Подключите «Родительский контроль» от RoboSky прямо сейчас и убедитесь в его эффективности!
+                    </h2>
+                    <p class="cta__description">
+                        Не упустите возможность защитить своего ребёнка в Интернете и обеспечить ему безопасное и комфортное пребывание в сети.
+                    </p>
+                </div>
+                <button class="cta__button" data-modal="phone">Попробовать бесплатно*</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__logo">
+                <img src="images/logo.svg" alt="RoboSky" class="footer__logo-img">
+            </div>
+            <div class="footer__links">
+                <a href="#" class="footer__link">Политика конфиденциальности</a>
+                <a href="#" class="footer__link">Условия использования</a>
+                <a href="#" class="footer__link">Поддержка</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Phone Modal -->
+    <div class="modal modal--phone" id="phoneModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" data-modal-close="phone">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M4 4L28 28M28 4L4 28" stroke="rgba(0, 0, 0, 0.4)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <div class="modal__body">
+                <h3 class="modal__title">Введите ваш номер телефона</h3>
+                <p class="modal__subtitle">Мы свяжемся с вами для настройки родительского контроля</p>
+                <form class="modal__form" id="phoneForm">
+                    <div class="modal__input-group">
+                        <input type="tel" class="modal__input" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <button type="submit" class="modal__submit">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal modal--success" id="successModal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close" data-modal-close="success">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M4 4L28 28M28 4L4 28" stroke="rgba(0, 0, 0, 0.4)" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <div class="modal__body">
+                <div class="modal__success-icon">
+                    <div class="modal__success-circle">
+                        <svg width="70" height="70" viewBox="0 0 70 70" fill="none">
+                            <path d="M17.5 35L31.67 49.17L52.5 20.83" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <h3 class="modal__title">Заявка успешно отправлена!</h3>
+                <p class="modal__subtitle">Наш специалист скоро с вами свяжется</p>
+                <button class="modal__submit" data-modal-close="success">Отлично</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
